@@ -1,0 +1,46 @@
+# Python
+backend/.venv/
+backend/venv/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/*.pyc
+backend/db.sqlite3
+backend/media/
+backend/staticfiles/
+
+# Frontend
+frontend/fitcore-web/node_modules/
+frontend/fitcore-web/dist/
+frontend/fitcore-web/.vite/
+
+# Environment
+.env
+.env.local
+backend/.env
+frontend/fitcore-web/.env
+frontend/fitcore-web/.env.local
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Test / coverage
+.coverage
+.pytest_cache/
+htmlcov/
+
+# Local environments and generated files across both frontends
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.sqlite3
+*.sqlite3-journal
+*.db
+.env*
+!.env.example
+!.env.*.example
+backend/debug.json
+backend/test_results*.txt

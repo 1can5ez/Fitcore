@@ -1,0 +1,21 @@
+export type SellMember = { id:number; member_code:string; full_name:string; phone:string; email?:string; debt_amount:number };
+export type SellPlanBenefit = { benefit_type:string; display_label:string; quantity:number; unit:string };
+export type SellPlan = { id:number; code?:string|null; name:string; plan_kind:'MEMBERSHIP'|'PT_PACKAGE'|'GROUP_CLASS_PACKAGE'|'ADDON'; price:number; duration_days:number; status:string; description?:string; benefits:SellPlanBenefit[] };
+export type SellPackageLineItemPayload = { plan_id:number; quantity:number };
+export type SellPackagePayload = { member_code:string; plan_id?:number; line_items?:SellPackageLineItemPayload[]; paid_amount:number; payment_method:'CASH'|'TRANSFER'|'CARD'; sale_mode?:'FULL'|'PARTIAL'|'DEBT' };
+export type SellPackageResponse = {
+  invoice_id:number;
+  invoice_code?:string;
+  invoice_status:string;
+  invoice_status_label:string;
+  member_package_status:string;
+  member_package_status_label:string;
+  payment_note:string;
+  payment_id?:number|null;
+  payment_code?:string;
+  paid_amount?:number;
+  balance_amount?:number;
+  sale_mode?:'FULL'|'PARTIAL'|'DEBT';
+  entitlements:{benefit_type?:string; display_label:string; quantity?:number; unit?:string}[];
+  ledger_note:string;
+};

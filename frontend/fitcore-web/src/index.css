@@ -1,0 +1,127 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  @apply bg-[#f8fafc] text-slate-800 antialiased;
+}
+
+
+:root {
+  color-scheme: light;
+  --fitcore-bg: #f6f8fb;
+  --fitcore-card: #ffffff;
+  --fitcore-border: #e2e8f0;
+  --fitcore-text: #0f172a;
+  --fitcore-muted: #64748b;
+  --fitcore-primary: #2563eb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+}
+
+::selection {
+  background: #bfdbfe;
+  color: #0f172a;
+}
+
+:focus-visible {
+  outline: 3px solid rgba(37, 99, 235, 0.35);
+  outline-offset: 2px;
+}
+
+button,
+a,
+input,
+select,
+textarea {
+  transition-property: color, background-color, border-color, box-shadow, transform, opacity;
+  transition-duration: 160ms;
+  transition-timing-function: ease;
+}
+
+button:active {
+  transform: translateY(1px);
+}
+
+input,
+select,
+textarea {
+  @apply placeholder:text-slate-400;
+}
+
+.fitcore-page {
+  @apply mx-auto max-w-[1400px] px-4 py-6 sm:px-6 lg:px-8;
+}
+
+.fitcore-card {
+  @apply rounded-3xl border border-slate-200 bg-white shadow-sm;
+}
+
+.fitcore-card-hover {
+  @apply transition hover:-translate-y-0.5 hover:shadow-md;
+}
+
+.fitcore-section-title {
+  @apply text-lg font-bold tracking-tight text-slate-950;
+}
+
+.fitcore-section-subtitle {
+  @apply mt-1 text-sm leading-6 text-slate-500;
+}
+
+.fitcore-table-wrap {
+  @apply overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm;
+}
+
+.fitcore-table-scroll {
+  @apply overflow-x-auto;
+}
+
+.fitcore-action-bar {
+  @apply flex flex-col gap-3 rounded-3xl border border-slate-200 bg-white p-4 shadow-sm lg:flex-row lg:items-center lg:justify-between;
+}
+
+.fitcore-chip {
+  @apply inline-flex items-center gap-1 rounded-full border border-slate-200 bg-slate-50 px-3 py-1 text-xs font-semibold text-slate-600;
+}
+
+.fitcore-sticky-panel {
+  @apply lg:sticky lg:top-24;
+}
+
+::-webkit-scrollbar {
+  height: 10px;
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 999px;
+  border: 2px solid #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+@media (max-width: 640px) {
+  .fitcore-card {
+    @apply rounded-2xl;
+  }
+}
